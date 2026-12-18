@@ -2,9 +2,11 @@ import numpy as np
 from pprint import pprint
 
 def make_hours ():
-    return np.arange(0.0,22.0,3.0)
+    return np.arange(0.0,22.0,3.0).tolist()
 
 def vector_report(values):
+    values = np.array(values)
+    values = vallues.astype(float).tolist()
     return {
         'third': values[2],
         'last' : values[-1],
